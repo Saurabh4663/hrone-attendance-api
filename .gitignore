@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+kit/
+kit.zip
+download.py
+test_*.py
+run_all_tests.py
+test.bin
